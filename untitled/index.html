@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Новый стиль для изображения-кружочка */
+        .image-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .round {
+            width: 100px; /* Уменьшаем размер */
+            height: 100px; /* Делаем квадратным для круга */
+            border-radius: 50%; /* Делаем идеальный круг */
+            object-fit: cover; /* Чтобы изображение заполняло круг */
+            margin-right: 20px; /* Отступ от текста */
+            box-shadow: 0 0 0 3px orange, 0 0 7px #333;
+        }
+
+        /* Остальные стили для структуры */
+        .header {
+            background-color: white;
+            color: orange;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-header {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .auth-buttons button {
+            margin-left: 10px;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .login-btn {
+            background-color: white;
+            color: black;
+        }
+
+        .register-btn {
+            background-color: orange;
+            color: white;
+        }
+
+        .title-box {
+            background-color: orange;
+            padding: 120px;
+            text-align: center;
+            margin: 20px 20px;
+        }
+
+        .content-columns {
+            display: flex;
+            padding: 20px;
+            gap: 40px;
+        }
+
+        .left-column {
+            flex: 1;
+        }
+
+        .right-column {
+            flex: 1;
+        }
+
+        .instruments-table {
+            margin-top: 20px;
+        }
+
+        .table-row {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .table-cell {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ffffff;
+            text-align: center;
+        }
+
+        .about-text {
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        hr {
+            margin: 40px 0;
+            border: 1px solid white;
+        }
+
+        .logo {
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+<!-- Шапка сайта -->
+<header class="header">
+    <div class="logo-header">LOGO</div>
+    <div class="auth-buttons">
+        <button class="login-btn">Войти</button>
+        <button class="register-btn">Зарегистрироваться</button>
+    </div>
+</header>
+
+<div class="title-box">
+    <h1>ГЛАВНЫЙ ЗАГОЛОВОК</h1>
+</div>
+
+<div class="content-columns">
+    <div class="left-column">
+        <!-- Контейнер для изображения и заголовка -->
+        <div class="image-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Studfarm_in_Turkmenistan_-_Flickr_-_Kerri-Jo_%2897%29.jpg/500px-Studfarm_in_Turkmenistan_-_Flickr_-_Kerri-Jo_%2897%29.jpg"
+                 alt="Изображение"
+                 class="round">
+            <h2>Name</h2>
+            <h6>Изменить</h6>
+            <div class="x-filterBox-filterInputContainer" role="search">
+                <input class="x-filterBox-filterInput"
+                       role="searchbox" maxlength="80"
+                       autocorrect="off" autocapitalize="off"
+                       spellcheck="false"
+                       placeholder="Изменить"
+                       aria-hidden="true"
+                       value=""
+                       tabindex="-1">
+                <div class="x-filterBox-overlay">
+                    <span class="x-filterBox-searchIconContainer">
+                        <svg role="img"
+                             height="16"
+                             width="16"
+                             class="Svg-ulyrgf-0 ghlXvf x-filterBox-searchIcon"
+                             aria-hidden="true"
+                             viewBox="0 0 16 16">
+                            <path d="M11.955 11.157A5.61 5.61 0 107.61 13.22c1.03 0 1.992-.282 2.822-.767l2.956 3.46 1.521-1.299-2.954-3.457zm-4.345.063A3.614 3.614 0 014 7.61 3.614 3.614 0 017.61 4a3.614 3.614 0 013.61 3.61 3.614 3.614 0 01-3.61 3.61z"></path></svg></span></div>
+                <button class="x-filterBox-expandButton"
+                        data-testid="expand-button"
+                        aria-hidden="false">
+                    <svg role="img"
+                         height="16"
+                         width="16"
+                         class="Svg-ulyrgf-0 ghlXvf x-filterBox-searchIcon"
+                         viewBox="0 0 16 16">
+                        <path d="M11.955 11.157A5.61 5.61 0 107.61 13.22c1.03 0 1.992-.282 2.822-.767l2.956 3.46 1.521-1.299-2.954-3.457zm-4.345.063A3.614 3.614 0 014 7.61 3.614 3.614 0 017.61 4a3.614 3.614 0 013.61 3.61 3.614 3.614 0 01-3.61 3.61z"></path></svg></button>
+            </div>
+
+
+        </div>
+        <h2>Инструменты</h2>
+        <div class="instruments-table">
+
+            <div class="table-row">
+                <div class="table-cell">Флейта</div>
+                <div class="table-cell">Скрипка</div>
+                <input
+                        type="text" value="" id="input"><input
+                    type="button" value="Отправить"
+                    onclick="getElementById('result').innerHTML =
+getElementById('input').value;">
+                <br />
+                 <span id="result"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="right-column">
+        <h3>О себе</h3>
+        <div class="about-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi volutpat lacus eu urna sollicitudin rhoncus. Donec efficitur rutrum dignissim. Donec efficitur lacinia consequat. Maeedras dapibus hendrerit suscipit. Cras nisi tortor, viverra eget vehicula a, scelerisque vel velit. Cras ullamcorper convallis turpis. Aliquam ac condimentum mi, sit amet suscipit dolor. Nulla vitae neque id turpis pharetra maximus. Nam porttitor, leo quis eleifend lacinia, ante purus elementum justo, id molestie lacus enim nec elit. Proin ut urna magna.
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<div class="logo">LOGO</div>
+</body>
+</html>
